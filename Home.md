@@ -1,6 +1,6 @@
 Welcome to the apollo wiki!
 
-Organizer user stories: 
+Organizer User Stories: 
 
 US 02.01.01 – [Create event & QR code](https://github.com/CMPUT301F25apollo/apollo/issues/12)
 
@@ -40,6 +40,8 @@ US 02.07.02 - [Send notifications - selected entrants](https://github.com/CMPUT3
 
 US 02.07.03 - [Send notifications - cancelled entrants](https://github.com/CMPUT301F25apollo/apollo/issues/30)
 
+
+Admin User Stories: 
 US 03.01.01 - [Remove events](https://github.com/CMPUT301F25apollo/apollo/issues/31)
 
 US 03.02.01 - [Remove profiles](https://github.com/CMPUT301F25apollo/apollo/issues/32)
