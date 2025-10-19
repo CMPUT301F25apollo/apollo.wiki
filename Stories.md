@@ -1,5 +1,3 @@
-Welcome to the apollo wiki!
-
 ## Organizer User Stories: 
 
 #### US 02.01.01 – [Create event & QR code](https://github.com/CMPUT301F25apollo/apollo/issues/12)
