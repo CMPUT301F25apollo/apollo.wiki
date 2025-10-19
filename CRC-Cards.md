@@ -1,5 +1,3 @@
-# CRC-card
-
 ## PoolingSystem
 | Responsibility                                              | Collaborator      |
 | ----------------------------------------------------------- | ----------------- |
