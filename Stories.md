@@ -1,3 +1,43 @@
+## Entrant User Stories:
+
+#### US 01.01.01 - [Join waiting list](https://github.com/CMPUT301F25apollo/apollo/issues/39)
+
+#### US 01.01.02 - [Leave waiting list](https://github.com/CMPUT301F25apollo/apollo/issues/40)
+
+#### US 01.01.03 - [See list of events](https://github.com/CMPUT301F25apollo/apollo/issues/41)
+
+#### US 01.01.04 - [Filter events](https://github.com/CMPUT301F25apollo/apollo/issues/42)
+
+#### US 01.02.01 - [Add personal info](https://github.com/CMPUT301F25apollo/apollo/issues/43)
+
+#### US 01.02.02 - [Update personal info](https://github.com/CMPUT301F25apollo/apollo/issues/44)
+
+#### US 01.02.03 - [History of events](https://github.com/CMPUT301F25apollo/apollo/issues/45)
+
+#### US 01.02.03 - [Delete profile](https://github.com/CMPUT301F25apollo/apollo/issues/46)
+
+#### US 01.04.01 - [Receive "win" notification](https://github.com/CMPUT301F25apollo/apollo/issues/47)
+
+#### US 01.04.02 - [Receive "loss" notification](https://github.com/CMPUT301F25apollo/apollo/issues/48)
+
+#### US 01.04.03 - [Opt out of notifications](https://github.com/CMPUT301F25apollo/apollo/issues/49)
+
+#### US 01.05.01 - [Get another sign up chance if someone cancels](https://github.com/CMPUT301F25apollo/apollo/issues/50)
+
+#### US 01.05.02 - [Accept invitation](https://github.com/CMPUT301F25apollo/apollo/issues/51)
+
+#### US 01.05.03 - [Decline invitation](https://github.com/CMPUT301F25apollo/apollo/issues/52)
+
+#### US 01.05.04 - [See total # of entrants](https://github.com/CMPUT301F25apollo/apollo/issues/53)
+
+#### US 01.05.05 - [See criteria or guidelines](https://github.com/CMPUT301F25apollo/apollo/issues/54)
+
+#### US 01.06.01 - [View event through QR](https://github.com/CMPUT301F25apollo/apollo/issues/55)
+
+#### US 01.06.02 - [Sign up for event](https://github.com/CMPUT301F25apollo/apollo/issues/56)
+
+#### US 01.07.01 - [Identified by phone](https://github.com/CMPUT301F25apollo/apollo/issues/57)
+
 ## Organizer User Stories: 
 
 #### US 02.01.01 – [Create event & QR code](https://github.com/CMPUT301F25apollo/apollo/issues/12)
