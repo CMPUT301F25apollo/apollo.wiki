@@ -1,1 +1,4 @@
-<img width="auto" height="auto" alt="APOLLO 301 STORYBOARD (1)" src="https://github.com/user-attachments/assets/597816ea-2754-464f-9c2b-f0f6e4e47c02" />
+<img 
+  src="https://github.com/user-attachments/assets/a8564c78-9985-4cc7-a90a-ca53d1323d18" 
+  alt="APOLLO 301 STORYBOARD (1)"  
+  style="width:auto; height:auto; max-width:100%; display:block;">
