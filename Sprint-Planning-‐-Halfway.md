@@ -1,7 +1,9 @@
 Planned Work for halfway point:
 
-Fix all remaining edge cases
-Ensure all user stories have test cases
+- Fix all remaining edge cases
+
+- Ensure all user stories have test cases
+
 Add organizer login and profile password edit
 Display sign-up validation errors
 Add event categories + poster images (sync organizer, entrant)
