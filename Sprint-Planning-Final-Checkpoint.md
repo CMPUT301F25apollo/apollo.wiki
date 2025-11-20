@@ -14,15 +14,15 @@ Planned Work for halfway point:
 - see a list of all the cancelled entrants (organizer)
 -  see a final list of entrants who enrolled for the event. (organizer)
 - cancel entrants that did not sign up for the event (organizer)
-- export a final list of entrants who enrolled for the event in CSV format (organizer)
-- want to see on a map where entrants joined my event waiting list from (organizer) 
-- enable or disable the geolocation requirement for my event (organizer)
 ### Marvin
 ### Kaitlin
 ### Hana
 ### Adna
 ## Week 2 (September 26th - December 3rd) 
 ### Hafiz
+- export a final list of entrants who enrolled for the event in CSV format (organizer)
+- want to see on a map where entrants joined my event waiting list from (organizer) 
+- enable or disable the geolocation requirement for my event (organizer)
 ### Marvin
 ### Kaitlin
 ### Hana
