@@ -8,7 +8,7 @@ Planned Work for halfway point:
 # Weekly Assignment:
 ## Week 1 (September 19th - September 26th) 
 ### Hafiz
-- [ ] Unchecked item
+- Some item
 ### Marvin
 ### Kaitlin
 ### Hana
