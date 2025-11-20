@@ -9,6 +9,7 @@ Planned Work for halfway point:
 ## Week 1 (September 19th - September 26th) 
 ### Hafiz
 - Update UML Diagram (based on feedback from TA)
+- Remove Login page (based on feedback from TA)
 ### Marvin
 ### Kaitlin
 ### Hana
