@@ -8,7 +8,7 @@ Planned Work for halfway point:
 # Weekly Assignment:
 ## Week 1 (September 19th - September 26th) 
 ### Hafiz
-- Some item
+- Update UML Diagram (based on feedback from TA)
 ### Marvin
 ### Kaitlin
 ### Hana
