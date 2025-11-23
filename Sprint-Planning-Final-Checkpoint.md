@@ -12,12 +12,18 @@ Planned Work for halfway point:
 - Remove Login page (based on feedback from TA)
 - implement view a list of all chosen entrants who are invited to apply (organizer)
 - see a list of all the cancelled entrants (organizer)
--  see a final list of entrants who enrolled for the event. (organizer)
+- see a final list of entrants who enrolled for the event. (organizer)
 - cancel entrants that did not sign up for the event (organizer)
+- sprint planning updating 
 ### Marvin
 ### Kaitlin
 ### Hana
 ### Adna
+Assigned:
+- US 02.05.03 As an organizer I want to be able to draw a replacement applicant from the pooling system when a previously selected applicant cancels or rejects the invitation.
+- US 01.04.02 As an entrant I want to receive notification of when I am not chosen on the app (when I "lose" the lottery) 
+- US 01.05.01 As an entrant I want another chance to be chosen from the waiting list if a selected user declines an invitation to sign up.
+- sprint planning updating 
 ## Week 2 (September 26th - December 3rd) 
 ### Hafiz
 - export a final list of entrants who enrolled for the event in CSV format (organizer)
