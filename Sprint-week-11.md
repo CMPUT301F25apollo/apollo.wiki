@@ -1,6 +1,6 @@
 # Marvin 
 * Worked on writing tests for classes 
-* Worked on upDATING CRC Cards
+* Worked on updating CRC Cards
 
 
 # Hafiz 
