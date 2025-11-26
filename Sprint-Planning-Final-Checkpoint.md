@@ -6,7 +6,7 @@ Planned Work for halfway point:
 
 
 # Weekly Assignment:
-## Week 1 (September 19th - September 26th) 
+## Week 1 (November 19th - November 26th) 
 ### Hafiz
 - Update UML Diagram (based on feedback from TA)
 - Remove Login page (based on feedback from TA)
@@ -24,7 +24,7 @@ Assigned:
 - US 01.04.02 As an entrant I want to receive notification of when I am not chosen on the app (when I "lose" the lottery) 
 - US 01.05.01 As an entrant I want another chance to be chosen from the waiting list if a selected user declines an invitation to sign up.
 - sprint planning updating 
-## Week 2 (September 26th - December 3rd) 
+## Week 2 (November 26th - December 3rd) 
 ### Hafiz
 - export a final list of entrants who enrolled for the event in CSV format (organizer)
 - want to see on a map where entrants joined my event waiting list from (organizer) 
