@@ -18,7 +18,6 @@ Planned Work for halfway point:
 ### Adna
 - Worked on project 0 
 
-<br> 
 ## Week 4 (September 21st - September 27th) 
 ### Hafiz 
 - Made Repo
@@ -46,7 +45,6 @@ Planned Work for halfway point:
 - Made a Shape class
 - Made a pull requests
 
-<br> 
 ## Week 5 (September 28th - October 4th) 
 ### Hafiz 
 - Worked on project 1
@@ -58,7 +56,7 @@ Planned Work for halfway point:
 - Worked on project 1
 ### Adna
 - Worked on project 1
-<br> 
+
 ## Week 6 (October 5th - October 11th) 
 ### Hafiz 
 - Joined Discord for communication
@@ -71,7 +69,6 @@ Planned Work for halfway point:
 ### Adna
 - Joined Discord for communication
 
-<br> 
 ## Week 7 (October 12th - October 18th) 
 ### Hafiz 
 - Planning CRC cards 
@@ -85,7 +82,7 @@ Planned Work for halfway point:
 ### Adna
 - Planning User Stories 
 
-<br> 
+
 ## Week 8 (October 19th - October 25th) 
 ### Hafiz 
 - Worked on CRC Wiki
@@ -100,7 +97,6 @@ Planned Work for halfway point:
 ### Adna
 - Made project issues
 
-<br> 
 ## Week 9 (October 26th - November 1st) 
 ### Hafiz 
 - merged pull requests
@@ -113,7 +109,6 @@ Planned Work for halfway point:
 ### Adna
 - Worked on user stories 
 
-<br> 
 ## Week 10 (November 2nd - November 8th) 
 ### Hafiz 
 - [US 01.07.01](https://github.com/CMPUT301F25apollo/apollo/issues/57)
@@ -158,7 +153,6 @@ Planned Work for halfway point:
 ### Hana 
 ### Adna
 
-<br> 
 ## Week 12 (November 16th - November 23rd) 
 ### Hafiz
 - Update UML Diagram (based on feedback from TA)
@@ -178,7 +172,6 @@ Assigned:
 - US 01.05.01 As an entrant I want another chance to be chosen from the waiting list if a selected user declines an invitation to sign up.
 - sprint planning updating 
 
-<br> 
 ## Week 13(November 24th - December 1st) 
 ### Hafiz
 - export a final list of entrants who enrolled for the event in CSV format (organizer)
