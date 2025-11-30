@@ -18,6 +18,7 @@ Planned Work for halfway point:
 ### Adna
 - Worked on project 0 
 
+<br> 
 ## Week 4 (September 21st - September 27th) 
 ### Hafiz 
 - Made Repo
@@ -45,6 +46,7 @@ Planned Work for halfway point:
 - Made a Shape class
 - Made a pull requests
 
+<br> 
 ## Week 5 (September 28th - October 4th) 
 ### Hafiz 
 - Worked on project 1
