@@ -109,7 +109,7 @@ Planned Work for halfway point:
 ### Adna
 - Worked on user stories 
 
-## Week 10 (November 2nd - November 8th) 
+## Week 10 (November 2nd - November 8th) (Halfway Point)
 ### Hafiz 
 - [US 01.07.01](https://github.com/CMPUT301F25apollo/apollo/issues/57)
 - [US 01.02.04](https://github.com/CMPUT301F25apollo/apollo/issues/46)
