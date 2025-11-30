@@ -5,7 +5,7 @@ Planned Work for halfway point:
 - Implement Admin
 
 # Weekly Assignment:
-<br> 
+<br/> 
 ## Week 3 (September 14th - september 20th) 
 ### Hafiz 
 - Worked on project 0 
