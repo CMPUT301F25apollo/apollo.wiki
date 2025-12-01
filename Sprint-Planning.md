@@ -74,7 +74,7 @@ Planned Work for halfway point:
 - Planning CRC cards 
 ### Marvin
 - Planning CRC cards
-### Kailin 
+### Kaitlin 
 - Planning Storyboard 
 ### Hana 
 - Planning Storyboard 
@@ -90,7 +90,7 @@ Planned Work for halfway point:
 - Worked on CRC Wiki
 - Worked on uploading the storyboard
 - Worked on updating the Wiki page
-### Kailin 
+### Kaitlin 
 - Completed storyboard 
 ### Hana 
 - Completed storyboard 
@@ -102,7 +102,7 @@ Planned Work for halfway point:
 - merged pull requests
 ### Marvin
 - Made the base activity for organizers and Entrants
-### Kailin 
+### Kaitlin 
 - Worked on integrating firebase 
 ### Hana 
 - Worked on user stories 
@@ -149,7 +149,8 @@ Planned Work for halfway point:
 - [US 03.05.01](https://github.com/CMPUT301F25apollo/apollo/issues/35)
 - [US 03.06.01](https://github.com/CMPUT301F25apollo/apollo/issues/36)
 - [US 03.07.01](https://github.com/CMPUT301F25apollo/apollo/issues/37)
-### Kailin 
+### Kaitlin 
+– No updates this week
 ### Hana 
 ### Adna
 
@@ -160,10 +161,10 @@ Planned Work for halfway point:
 - implement view a list of all chosen entrants who are invited to apply (organizer)
 - want to see on a map where entrants joined my event waiting list from (organizer) 
 - enable or disable the geolocation requirement for my event (organizer)
-
 ### Marvin
 - Assigned tasks and User Stories 
 ### Kaitlin
+– If an entrant has been selected for an event, the "Leave Waitlist" button turns into a "Sign Up" button and they can register directly from the event details
 ### Hana
 ### Adna
 Assigned:
@@ -178,13 +179,20 @@ Assigned:
 - see a list of all the cancelled entrants (organizer)
 - see a final list of entrants who enrolled for the event. (organizer)
 - cancel entrants that did not sign up for the event (organizer)
-
 ### Marvin
 - Fixed QR code scanner 
 - Made image searchable in admin UX
 - Update event card in Admin 
-
 ### Kaitlin
+– Organizers can edit event details
+– Organizers can send notifications to selected entrants
+– Organizers can send notifications to cancelled entrants
+– Entrants can opt out of notifications
+– Fixed registration logic (entrants cannot join waitlist if the registration period has either A. not started or B. closed)
+– Entrants can see a history of all their events
+– Entrants can see a list of all events they've been selected for
+– Entrants can see a list of all events they've been waitlisted for
+– Entrants can see a list of all events they were either selected or waitlisted for, for which the event date has now passed
 ### Hana
 ### Adna
 - [US 01.04.02](https://github.com/CMPUT301F25apollo/apollo/issues/48)
