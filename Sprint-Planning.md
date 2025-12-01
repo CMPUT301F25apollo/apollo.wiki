@@ -164,7 +164,7 @@ Planned Work for halfway point:
 ### Marvin
 - Assigned tasks and User Stories 
 ### Kaitlin
-– If an entrant has been selected for an event, the "Leave Waitlist" button turns into a "Sign Up" button and they can register directly from the event details
+* If an entrant has been selected for an event, the "Leave Waitlist" button turns into a "Sign Up" button and they can register directly from the event details
 ### Hana
 ### Adna
 Assigned:
@@ -184,15 +184,15 @@ Assigned:
 - Made image searchable in admin UX
 - Update event card in Admin 
 ### Kaitlin
-– Organizers can edit event details
-– Organizers can send notifications to selected entrants
-– Organizers can send notifications to cancelled entrants
-– Entrants can opt out of notifications
-– Fixed registration logic (entrants cannot join waitlist if the registration period has either A. not started or B. closed)
-– Entrants can see a history of all their events
-– Entrants can see a list of all events they've been selected for
-– Entrants can see a list of all events they've been waitlisted for
-– Entrants can see a list of all events they were either selected or waitlisted for, for which the event date has now passed
+* Organizers can edit event details
+* Organizers can send notifications to selected entrants
+* Organizers can send notifications to cancelled entrants
+* Entrants can opt out of notifications
+* Fixed registration logic (entrants cannot join waitlist if the registration period has either A. not started or B. closed)
+* Entrants can see a history of all their events
+* Entrants can see a list of all events they've been selected for
+* Entrants can see a list of all events they've been waitlisted for
+* Entrants can see a list of all events they were either selected or waitlisted for, for which the event date has now passed
 ### Hana
 ### Adna
 - [US 01.04.02](https://github.com/CMPUT301F25apollo/apollo/issues/48)
