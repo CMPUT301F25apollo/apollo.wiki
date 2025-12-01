@@ -150,7 +150,7 @@ Planned Work for halfway point:
 - [US 03.06.01](https://github.com/CMPUT301F25apollo/apollo/issues/36)
 - [US 03.07.01](https://github.com/CMPUT301F25apollo/apollo/issues/37)
 ### Kaitlin 
-– No updates this week
+* No updates this week
 ### Hana 
 ### Adna
 
