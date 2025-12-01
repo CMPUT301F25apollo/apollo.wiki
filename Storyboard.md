@@ -34,8 +34,6 @@
   style="max-width:100%; height:auto; display:block; margin-bottom:30px;">
 
 
-
-
 <img 
   src="https://github.com/user-attachments/assets/4d1377a0-1c1e-4946-a4a2-af2fdd5248fd"
   alt="Storyboard Frame 7"
@@ -45,4 +43,10 @@
   src="https://github.com/user-attachments/assets/e909be00-45e4-4b7c-8231-4ccbaff92198"
   alt="Storyboard Frame 8"
   style="max-width:100%; height:auto; display:block; margin-bottom:30px;">
+
+<img 
+  src="https://github.com/user-attachments/assets/c7b2f903-905c-4af2-abf8-5361b6a08546"
+  alt="Storyboard Frame 8"
+  style="max-width:100%; height:auto; display:block; margin-bottom:30px;">
+
 
