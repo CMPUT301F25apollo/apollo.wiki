@@ -1,5 +1,6 @@
 # Class diagram
 ## Admin
+![admin](https://github.com/user-attachments/assets/691833fa-f595-4126-9b83-c5c5e1f5d357)
 
 
 ## Organizer 
