@@ -1,6 +1,7 @@
 # Class diagram
 ## Admin
-![admin](https://github.com/user-attachments/assets/691833fa-f595-4126-9b83-c5c5e1f5d357)
+<img width="3612" height="624" alt="admin" src="https://github.com/user-attachments/assets/0a6479bd-263e-4509-986c-ef25a6b22705" />
+
 
 
 ## Organizer 
