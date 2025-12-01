@@ -117,6 +117,8 @@ Planned Work for halfway point:
 - [US 01.02.04](https://github.com/CMPUT301F25apollo/apollo/issues/46)
 - [US 01.02.02](https://github.com/CMPUT301F25apollo/apollo/issues/44)
 - [US 01.02.01](https://github.com/CMPUT301F25apollo/apollo/issues/43)
+- [US 01.02.04](https://github.com/CMPUT301F25apollo/apollo/issues/108)
+
 ### Marvin
 - [US 02.02.01](https://github.com/CMPUT301F25apollo/apollo/issues/109)
 - [US 01.06.01](https://github.com/CMPUT301F25apollo/apollo/issues/55)
@@ -134,7 +136,6 @@ Planned Work for halfway point:
 - [US 01.01.03](https://github.com/CMPUT301F25apollo/apollo/issues/41)
 - [US 01.01.02](https://github.com/CMPUT301F25apollo/apollo/issues/40)
 - [US 01.01.01](https://github.com/CMPUT301F25apollo/apollo/issues/39)
-- [US 01.02.04](https://github.com/CMPUT301F25apollo/apollo/issues/108)
 ### Adna
 - [US 01.04.01](https://github.com/CMPUT301F25apollo/apollo/issues/47)
 - [US 02.05.01](https://github.com/CMPUT301F25apollo/apollo/issues/20)
@@ -154,6 +155,7 @@ Planned Work for halfway point:
 ### Kaitlin 
 * No updates this week
 ### Hana 
+* No updates this week
 ### Adna
 
 ## Week 12 (November 16th - November 23rd) 
@@ -168,6 +170,9 @@ Planned Work for halfway point:
 ### Kaitlin
 * If an entrant has been selected for an event, the "Leave Waitlist" button turns into a "Sign Up" button and they can register directly from the event details
 ### Hana
+- US 01.05.02 As an entrant I want to be able to accept the invitation to register/sign up when chosen to participate in an event.
+- US 01.05.03 As an entrant I want to be able to decline an invitation when chosen to participate in an event.
+
 ### Adna
 Assigned:
 - US 02.05.03 As an organizer I want to be able to draw a replacement applicant from the pooling system when a previously selected applicant cancels or rejects the invitation.
@@ -196,5 +201,8 @@ Assigned:
 * Entrants can see a list of all events they've been waitlisted for
 * Entrants can see a list of all events they were either selected or waitlisted for, for which the event date has now passed
 ### Hana
+- Storyboard
+- Made notification interface more user friendly for entrants
+- Fixed notification and way its being stored in firebase
 ### Adna
 - [US 01.04.02](https://github.com/CMPUT301F25apollo/apollo/issues/48)
