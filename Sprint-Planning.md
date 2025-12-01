@@ -81,6 +81,7 @@ Planned Work for halfway point:
 - Made initial Wiki Page
 ### Adna
 - Planning User Stories 
+- Planning Storyboard 
 
 
 ## Week 8 (October 19th - October 25th) 
@@ -95,7 +96,8 @@ Planned Work for halfway point:
 ### Hana 
 - Completed storyboard 
 ### Adna
-- Made project issues
+- Made product backlog
+- Completed storyboard 
 
 ## Week 9 (October 26th - November 1st) 
 ### Hafiz 
