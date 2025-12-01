@@ -62,7 +62,7 @@ Planned Work for halfway point:
 - Joined Discord for communication
 ### Marvin
 - Joined Discord for communication
-### Kailin 
+### Kaitlin 
 - Joined Discord for communication
 ### Hana 
 - Joined Discord for communication
@@ -122,7 +122,7 @@ Planned Work for halfway point:
 - [US 02.03.01](https://github.com/CMPUT301F25apollo/apollo/issues/17)
 - [US 02.02.01](https://github.com/CMPUT301F25apollo/apollo/issues/14)
 - [US 02.01.04](https://github.com/CMPUT301F25apollo/apollo/issues/13)
-### Kailin 
+### Kaitlin 
 - [US 02.04.02](https://github.com/CMPUT301F25apollo/apollo/issues/19)
 - [US 02.04.01](https://github.com/CMPUT301F25apollo/apollo/issues/18)
 - [US 02.01.01](https://github.com/CMPUT301F25apollo/apollo/issues/12)
