@@ -11,7 +11,7 @@ Planned Work for halfway point:
 - Worked on project 0 
 ### Marvin
 - Worked on project 0 
-### Kailin 
+### Kaitlin 
 - Worked on project 0 
 ### Hana 
 - Worked on project 0 
