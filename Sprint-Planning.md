@@ -29,7 +29,7 @@ Planned Work for halfway point:
 - Made a branch
 - Made a Shape class
 - Made a pull requests
-### Kailin 
+### Kaitlin 
 - Cloned repo 
 - Made a branch
 - Made a Shape class
@@ -50,7 +50,7 @@ Planned Work for halfway point:
 - Worked on project 1
 ### Marvin
 - Worked on project 1
-### Kailin 
+### Kaitlin 
 - Worked on project 1
 ### Hana 
 - Worked on project 1
