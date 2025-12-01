@@ -194,6 +194,7 @@ Assigned:
 * Organizers can edit event details
 * Organizers can send notifications to selected entrants
 * Organizers can send notifications to cancelled entrants
+* Organizers can send notifications to waitlisted entrants
 * Entrants can opt out of notifications
 * Fixed registration logic (entrants cannot join waitlist if the registration period has either A. not started or B. closed)
 * Entrants can see a history of all their events
