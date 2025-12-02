@@ -34,8 +34,11 @@
        alt="Screenshot 5"
        style="max-width:100%; height:auto;"/>
 </p>
+<p align="center">
+  <img alt="Screenshot 2025-12-01 at 5 36 09 PM" src="https://github.com/user-attachments/assets/66899508-f357-425c-acec-1ab2025f16b7"
+       style="max-width:100%; height:auto;"/>
+</p>
 
-<img width="1731" height="1152" alt="Screenshot 2025-12-01 at 5 36 09 PM" src="https://github.com/user-attachments/assets/66899508-f357-425c-acec-1ab2025f16b7" />
 
 
 
