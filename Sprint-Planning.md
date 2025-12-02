@@ -137,8 +137,14 @@ Planned Work for halfway point:
 - [US 01.01.02](https://github.com/CMPUT301F25apollo/apollo/issues/40)
 - [US 01.01.01](https://github.com/CMPUT301F25apollo/apollo/issues/39)
 ### Adna
-- [US 01.04.01](https://github.com/CMPUT301F25apollo/apollo/issues/47)
-- [US 02.05.01](https://github.com/CMPUT301F25apollo/apollo/issues/20)
+US 01.02.04 As an entrant, I want to delete my profile if I no longer wish to use the app.
+US 01.04.01 As an entrant I want to receive notification when I am chosen to participate from the waiting list (when I "win" the lottery)
+US 01.04.02 As an entrant I want to receive notification of when I am not chosen on the app (when I "lose" the lottery)
+US 02.05.01 As an organizer I want to send a notification to chosen entrants to sign up for events.
+US 02.05.02 As an organizer I want to set the system to sample a specified number of attendees to register for the event.
+US 02.05.03 As an organizer I want to be able to draw a replacement applicant from the pooling system when a previously selected applicant cancels or rejects the invitation.
+US 02.07.01 As an organizer I want to send notifications to all entrants on the waiting list
+US 02.07.02 As an organizer I want to send notifications to all selected entrants
 
 
 ## Week 11 (November 9th - November 15th) (Reading week)
@@ -157,7 +163,7 @@ Planned Work for halfway point:
 ### Hana 
 * No updates this week
 ### Adna
-
+no updates
 ## Week 12 (November 16th - November 23rd) 
 ### Hafiz
 - Update UML Diagram (based on feedback from TA)
@@ -206,4 +212,13 @@ Assigned:
 - Made notification interface more user friendly for entrants
 - Fixed notification and way its being stored in firebase
 ### Adna
-- [US 01.04.02](https://github.com/CMPUT301F25apollo/apollo/issues/48)
+US 01.02.04 As an entrant, I want to delete my profile if I no longer wish to use the app.
+US 01.04.01 As an entrant I want to receive notification when I am chosen to participate from the waiting list (when I "win" the lottery)
+US 01.04.02 As an entrant I want to receive notification of when I am not chosen on the app (when I "lose" the lottery)
+US 02.05.01 As an organizer I want to send a notification to chosen entrants to sign up for events.
+US 02.05.02 As an organizer I want to set the system to sample a specified number of attendees to register for the event.
+US 02.05.03 As an organizer I want to be able to draw a replacement applicant from the pooling system when a previously selected applicant cancels or rejects the invitation.
+US 02.07.01 As an organizer I want to send notifications to all entrants on the waiting list
+US 02.07.02 As an organizer I want to send notifications to all selected entrants
+- javadoc
+- unit tests for organizer and entrants
