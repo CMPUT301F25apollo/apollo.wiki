@@ -58,8 +58,8 @@
 
 
 <img width="503" height="590" alt="Screenshot 2025-12-01 at 5 06 53 PM" src="https://github.com/user-attachments/assets/2ca7f5f3-18a9-4979-8324-43ed13ce2ffe" />
-<img width="1300" height="1167" alt="Screenshot 2025-12-01 at 5 36 22 PM" src="https://github.com/user-attachments/assets/cae69206-ea1a-43bd-9520-98496ce4f5e8" />
-<img width="1077" height="1057" alt="Screenshot 2025-12-01 at 5 36 29 PM" src="https://github.com/user-attachments/assets/d023169c-7cb4-43cf-a00c-7e7649589547" />
+<img max-width="100%" height="auto" alt="Screenshot 2025-12-01 at 5 36 22 PM" src="https://github.com/user-attachments/assets/cae69206-ea1a-43bd-9520-98496ce4f5e8" />
+<img max-width="100%" height="auto" alt="Screenshot 2025-12-01 at 5 36 29 PM" src="https://github.com/user-attachments/assets/d023169c-7cb4-43cf-a00c-7e7649589547" />
 
 
 
